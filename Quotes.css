@@ -1,0 +1,106 @@
+/* พื้นหลัง */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: linear-gradient(to right, #f3c6f5, #cce6f5);
+}
+
+.container {
+  padding: 20px;
+  position: relative;
+  text-align: center;
+}
+
+/* ปุ่มย้อนกลับ */
+.back-button {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: #d1f0ff;
+  color: black;
+  width: 50px;
+  height: 50px;
+  font-size: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition:  0.3s, transform 0.2s;
+}
+
+.back-button:hover {
+  background-color: #bce6f7;
+  transform: scale(1.1);
+}
+
+/* หัวข้อ */
+.quote-title {
+  background-color: #fff3b0;
+  padding: 15px 40px;
+  border-radius: 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  color: #333;
+  display: inline-block;
+  margin-bottom: 40px;
+}
+
+/* ส่วนเนื้อหา */
+.quote-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* รูปภาพ */
+.quote-image img {
+  width: 200px;
+  height: auto;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* ข้อความ */
+.quote-text {
+  text-align: left;
+  max-width: 400px;
+}
+
+.english-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.thai-quote {
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .quote-section {
+    flex-direction: column;
+  }
+
+  .quote-text {
+    text-align: center;
+  }
+}
+.quote-image img {
+  width: 200px;
+  height: 280px;
+  object-fit: cover;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  clip-path: ellipse(100% 85% at 50% 40%);
+}
